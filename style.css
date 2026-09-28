@@ -1,0 +1,189 @@
+.navbar {
+background-color:rgb(222, 0, 0);
+width: 100%;
+height: 28.8rem;
+}
+
+.tabs {
+    color: rgb(113, 14, 35);
+    font-family: "Open Sans";
+    font-size: 25px;
+    text-align: left;
+    text-decoration: none;
+    margin: 0px;
+}
+
+.tabsstuff {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 32px;
+}
+
+.tabs2 {
+    color: rgb(227, 0, 49);
+    font-size: 25px;
+    text-align: left;
+    text-decoration: none;
+}
+
+.tabs2stuff {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 32px;
+}
+
+.contactme {
+    color: rgb(227, 0, 49);
+    font-size: 25px;
+    text-align: left;
+    text-decoration: none;
+}
+
+.qoute {
+    color: rgb(227, 0, 49);
+    font-size: 300px;
+    text-align: left;
+    text-decoration: none;
+}
+
+.qouteby {
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    text-align: left;
+    text-decoration: none;
+}
+
+.tabs:hover {
+    color: #EFE9CD;
+}
+
+.tabs:active {
+    color: rgb(243, 0, 53);
+}
+
+.tabs2:hover {
+    color: #305783;
+
+}
+
+.tabs2:active {
+    color: rgb(1, 1, 1);
+}
+
+body {
+    font-family: "Open Sans";
+    background: #EFE9CD;
+    font-size: 25px;
+}
+
+.logo1 {
+display: flex;
+justify-content: left;
+color: #EFE9CD;
+text-align: center;
+font-size: 240px;
+width: 100%;
+height: 10.25rem;
+margin: 0px;
+}
+
+.logo2 {
+justify-content: left;
+color: #EFE9CD;
+text-align: center;
+font-family: "Condiment";
+font-size: 250px;
+width: 400px;
+margin: 0px;
+}
+
+.open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "width" 100;
+}
+
+.open-sans2 {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: bold;
+  font-variation-settings: "width" 200;
+  font-size: xxx-large;
+}
+
+.italianno-regular {
+  font-family: "Italianno", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.condiment-regular {
+  font-family: "Condiment", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+.container {
+  gap: 10px; /* Controls how close the two elements are */
+  padding: 20px;
+}
+
+.box-one {
+  background-color: #ff9999;
+  padding: 10px;
+}
+
+.box-two {
+  background-color: #9999ff;
+  padding: 10px;
+}
+
+.flowers {
+    width: 100vw;
+}
+
+.me {
+    height: 25.8vw;
+    margin-left: 0%;
+}
+
+.logo3 {
+color: #EFE9CD;
+text-align: right;
+font-size: 240px;
+background-color:#305783;
+width: 50%;
+height: 15.8rem;
+margin: 0px;
+}
+
+.logo3stuff {
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    gap: 42px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75 rem;
+}
+
+.child {
+    display: flex;
+    flex-direction: column;
+    gap: 8 px;
+}
+
+@media screen and (min-width:320px) {
+    .container {
+        display: flex;
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+}
