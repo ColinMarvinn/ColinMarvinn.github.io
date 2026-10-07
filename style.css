@@ -1,7 +1,10 @@
 .navbar {
 background-color:rgb(222, 0, 0);
 width: 100%;
-height: 28.8rem;
+height: 638px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
 }
 
 .tabs {
@@ -10,14 +13,27 @@ height: 28.8rem;
     font-size: 25px;
     text-align: left;
     text-decoration: none;
-    margin: 0px;
+    padding-left: 50px;
+    padding-right: 50px;
 }
 
 .tabsstuff {
     display: flex;
     flex-direction: row;
     justify-content: center;
+    gap: 3px;
+    margin-left: 10%;
+}
+
+.tabsstuff2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
     gap: 32px;
+    background-color: rgba(118, 4, 29, 0.368);
+    border-radius: 25px;
+    width: 90%;
+    margin-left: 10%;
 }
 
 .tabs2 {
@@ -28,6 +44,10 @@ height: 28.8rem;
 }
 
 .tabs2stuff {
+    background-color: rgba(227, 0, 49, 0.195);
+    border-radius: 25px;
+    width: 75%;
+    margin-left: 13%;
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -37,15 +57,21 @@ height: 28.8rem;
 .contactme {
     color: rgb(227, 0, 49);
     font-size: 25px;
-    text-align: left;
+    text-align: center;
     text-decoration: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
 }
 
 .qoute {
     color: rgb(227, 0, 49);
-    font-size: 300px;
+    font-size: 200px;
     text-align: left;
     text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75 rem;
 }
 
 .qouteby {
@@ -83,10 +109,10 @@ display: flex;
 justify-content: left;
 color: #EFE9CD;
 text-align: center;
-font-size: 240px;
+font-size: 310px;
 width: 100%;
-height: 10.25rem;
-margin: 0px;
+height: 11.5rem;
+margin-top: -70px;
 }
 
 .logo2 {
@@ -94,9 +120,10 @@ justify-content: left;
 color: #EFE9CD;
 text-align: center;
 font-family: "Condiment";
-font-size: 250px;
+font-size: 300px;
 width: 400px;
-margin: 0px;
+margin-top: -200px;
+margin-bottom: -185px;
 }
 
 .open-sans {
@@ -144,27 +171,39 @@ margin: 0px;
 
 .flowers {
     width: 100vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
 }
 
 .me {
-    height: 25.8vw;
+    height: 638px;
     margin-left: 0%;
+    justify-content: right;
+}
+
+.me-container {
+    height: 64px;
+    overflow-y: visible;
+}
+
+.logo3container {
+color: #EFE9CD;
+background-color:#305783;
 }
 
 .logo3 {
-color: #EFE9CD;
 text-align: right;
-font-size: 240px;
-background-color:#305783;
+font-size: 290px;
 width: 50%;
-height: 15.8rem;
-margin: 0px;
+margin: 58px;
+height: 5rem;
+padding-bottom: 10%;
+margin-top: -2%;
 }
 
 .logo3stuff {
-    display: flex;
-    flex-direction: row;
-    justify-content: right;
+    padding-right: 4%;
     gap: 42px;
 }
 
@@ -174,10 +213,21 @@ margin: 0px;
     gap: 0.75 rem;
 }
 
+
 .child {
     display: flex;
     flex-direction: column;
     gap: 8 px;
+    padding-right: 15%;
+    padding-left: 5%;
+}
+
+.child2 {
+    display: flex;
+    flex-direction: column;
+    gap: 8 px;
+    padding-right: 15%;
+    padding-left: 10%;
 }
 
 @media screen and (min-width:320px) {
@@ -186,4 +236,122 @@ margin: 0px;
         flex-direction: row;
         gap: 1.5rem;
     }
+}
+
+.bottomcontent {
+    text-align: center;
+}
+
+.flowersbackground {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+
+    height: 1608px;
+    background-image: url(./assets/flowers.jpeg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+.colorblock {
+background-color:#305783;
+width: 10%;
+height: 100px;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+margin-top: 3%;
+}
+
+.colorblock2 {
+background-color:#305783;
+width: 32%;
+height: 100px;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+margin-left: -13%;
+margin-top: 10%;
+margin-right: 5%;
+}
+
+.colorblock3 {
+background-color:rgb(227, 0, 49);
+width: 15%;
+height: 150px;
+display: flex;
+flex-direction:  column;
+justify-content: space-between;
+margin-bottom: 34%;
+margin-top: 4.5%;
+}
+
+
+.colorblockqoute {
+background-color: #EFE9CD;
+width: 60%;
+height: 1000px;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+}
+
+.qoute1 {
+    color: rgb(227, 0, 49);
+    font-size: 180px;
+    text-align: Left;
+    margin-left: 3%;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75 rem;
+}
+
+.qouteby1 {
+    color: rgb(0, 0, 0);
+    font-size: 35px;
+    text-align: center;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75 rem;
+    justify-content: space-between;
+    margin-bottom: 37%;
+}
+
+.qouteby1back {
+    background-color: green;
+    width: 60%;
+    height: 12%;
+    border-radius: 25px;
+}
+
+.gradient1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;    
+}
+
+.gradient2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;    
+}
+
+.letstalk {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    margin-right: 20%;
+    margin-top: 1%;
+}
+
+.pagetext {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-content: center;
+    text-align: center;  
+    margin-left: 20%;
+    margin-right: 20%;
 }
