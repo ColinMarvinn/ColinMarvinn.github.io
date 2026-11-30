@@ -9,36 +9,47 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Condiment&family=Italianno&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
-
-    </head> </p>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $("document").ready(
+        () => {
+            $(".hamburger").click(() => $(".navbar").slideToggle());
+            $(".closex").click(() => $(".navbar").fadeOut());
+        }
+    )
+</script>
+    </head> 
     <body>
         <div class="open-sans navbar">
-            <div class="tabsstuff2">
-                <div class="tabsstuff">
+            <div class="container">
+                <div class="tabsstuff tabsstuff2">
+                    <div class="name"> <p> <b> COLIN MARVIN </b> </p> </div>
+                    <div>
                     <p>
                         <a href="/index.html" class="tabs">
-                        <b>COLIN MARVIN</b>
-                    </a> </p>
+                        <b>HOME</b>
+                    </a> </p> </div>
                     <!--NOTICE THERES NO TARGET OR REL ATTRIBUTES-->
-                    <p>
+                    <div> <p>
                         <a href="/photography" class="tabs">
                         <b>PHOTOGRAPHY</b>
-                    </a> </p>
-
+                    </a> </p> </div>
+                    <div>
                     <p> <a href="/branding" class="tabs">
                         <b>BRANDING</b>
-                    </a> </p>
-
+                    </a> </p> </div>
+                    <div>
                     <p> <a href="/digitalmedia" class="tabs">
                         <b>DIGITAL MEDIA</b>
-                    </a> </p>
-
+                    </a> </p> </div>
+                    <div>
                     <p> <a href="/aboutme" class="tabs">
                         <b>ABOUT ME</b>
                     </a> </p>
+                    </div>
                 </div>
                 <div class="me-container">
-                   <div> <img src="./assets/me.jpeg" class="me"/> </div>
+                   <div class="me-inner"> <img src="./assets/me.jpeg" class="me"/> </div>
                 </div>
             </div>
 
@@ -136,8 +147,8 @@
 </defs>
 </svg>
 </div>
-            <div class="flowersbackground">
-                
+            <div>
+                <div> <img src="./assets/flowers1.jpeg" class="flowers1stuff"> </div>
                 <div class="colorblockqoute">
                     <div class="colorblock3">
                     </div>
